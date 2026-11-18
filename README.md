@@ -11,6 +11,10 @@
 
 Alahmari K. A., Alshehri S. "Evaluating the efficacy of vestibular rehabilitation therapy on quality of life in persistent postural-perceptual dizziness: the role of anxiety and depression in treatment outcomes." *Frontiers in Neurology* 2025; 16: 1524324, published 4 February 2025. [doi:10.3389/fneur.2025.1524324](https://doi.org/10.3389/fneur.2025.1524324) · [Europe PMC](https://europepmc.org/article/PMC/PMC11834867).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The data file is **`Table_1.xlsx`** (sheet `Sheet1`, transcribed in `table_1.csv`), listed under "Supplementary material" with no caption. One row per patient: 94 `VRT` rows, then 94 `Non-VRT` rows; columns Group, Age, Gender, Symptom Duration, DHI Score, HADS Anxiety Score, HADS Depression Score, EQ-5D Score. Numeric cells have 14 to 16 significant digits; none of the Age, DHI and HADS values is an integer.
@@ -206,7 +210,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (funding statement). "The authors extend their appreciation to the Deanship of Research and Graduate Studies at King Khalid University, Kingdom of Saudi Arabia for funding this work through a Small Research Group under grant number RGP: 1/117/45."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
